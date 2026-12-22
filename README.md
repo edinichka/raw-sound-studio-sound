@@ -2,10 +2,19 @@
 
 Console-style mixing for Studio One.
 
+![RSR Hub: six channel strips and two bus compressors in one console window](docs/images/rsr-hub.png)
+
+**Install:** download `RSR-Setup-0.1.1.exe` from the [Releases](../../releases) page and run it (Windows 10/11 x64).
+The setup is not signed, so Windows SmartScreen may show a warning.
+
 ## Components
 - RSR Hub (`hub/`): the console window; controls all open RSR plug-ins, Mackie Control transport, MIDI controller
 - RSR Strip (`plugins/OwnStrip/`): channel strip, VST3
 - RSR Bus (`plugins/OwnBus/`): bus compressor, VST3
+
+| RSR Strip | RSR Bus |
+|---|---|
+| ![RSR Strip: compressor, gate, filters, four-band EQ and meters](docs/images/rsr-strip.png) | ![RSR Bus: gain reduction meter, compressor knobs and TUBE stage](docs/images/rsr-bus.png) |
 
 Shared code is in `shared/`, the audio processing in `dsp/`.
 
@@ -63,3 +72,6 @@ Result: `installer\Output\RSR-Setup-<version>.exe`. The version is set in `CMake
 
 Setup asks for two folders: the hub (default `C:\Program Files\RSR`) and the plug-ins (default
 `C:\Program Files\Common Files\VST3\RSR`). Silent install: `/SILENT /DIR="..." /VSTDIR="..."`.
+
+## Credits
+Vibe-coded ("навайбкожено") by [edinichka](https://github.com/edinichka) together with Claude (Anthropic), the co-author of the code.
