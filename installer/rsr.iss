@@ -17,6 +17,7 @@ AppName=RSR
 AppVersion={#AppVer}
 AppVerName=RSR {#AppVer}
 AppPublisher=RSR
+AppSupportURL=https://github.com/edinichka/raw-sound-studio-sound
 DefaultDirName={autopf}\RSR
 ; The built-in folder page always comes before the components page; HubPage in [Code] replaces it.
 DisableDirPage=yes
@@ -39,6 +40,7 @@ RestartApplications=no
 
 [Languages]
 Name: "ru"; MessagesFile: "compiler:Languages\Russian.isl"
+Name: "uk"; MessagesFile: "compiler:Languages\Ukrainian.isl"
 Name: "en"; MessagesFile: "compiler:Default.isl"
 
 [Types]
@@ -52,26 +54,37 @@ Name: "bus"; Description: "RSR Bus (VST3)"; Types: full
 
 [CustomMessages]
 ru.FullType=Полная установка
+uk.FullType=Повне встановлення
 en.FullType=Full installation
 ru.CustomType=Выборочная установка
+uk.CustomType=Вибіркове встановлення
 en.CustomType=Custom installation
 ru.HubPageTitle=Папка RSR Hub
+uk.HubPageTitle=Папка RSR Hub
 en.HubPageTitle=RSR Hub folder
 ru.HubPageDesc=Куда установить программу RSR Hub?
+uk.HubPageDesc=Куди встановити програму RSR Hub?
 en.HubPageDesc=Where should the RSR Hub program be installed?
 ru.HubPageText=RSR Hub будет установлен в эту папку. Папка для плагинов выбирается отдельно.
+uk.HubPageText=RSR Hub буде встановлено в цю папку. Папка для плагінів вибирається окремо.
 en.HubPageText=RSR Hub will be installed in this folder. The plug-in folder is chosen separately.
 ru.VstPageTitle=Папка плагинов VST3
+uk.VstPageTitle=Папка плагінів VST3
 en.VstPageTitle=VST3 plug-in folder
 ru.VstPageDesc=Куда установить RSR Strip и RSR Bus?
+uk.VstPageDesc=Куди встановити RSR Strip і RSR Bus?
 en.VstPageDesc=Where should RSR Strip and RSR Bus be installed?
 ru.VstPageText=Studio One сама ищет плагины в папке C:\Program Files\Common Files\VST3 и во вложенных папках.%n%nЕсли выбрать другую папку, добавьте её в настройках Studio One в список папок VST-плагинов.
+uk.VstPageText=Studio One сама шукає плагіни в папці C:\Program Files\Common Files\VST3 та її підпапках.%n%nЯкщо вибрати іншу папку, додайте її до списку папок VST-плагінів у налаштуваннях Studio One.
 en.VstPageText=Studio One looks for plug-ins in C:\Program Files\Common Files\VST3 and its subfolders by itself.%n%nIf you choose another folder, add it to the VST plug-in locations in the Studio One settings.
 ru.ReadyHub=Папка RSR Hub:
+uk.ReadyHub=Папка RSR Hub:
 en.ReadyHub=RSR Hub folder:
 ru.ReadyVst=Папка плагинов VST3:
+uk.ReadyVst=Папка плагінів VST3:
 en.ReadyVst=VST3 plug-in folder:
 ru.OldDevFound=В папке плагинов есть старые версии:%n%n%1%nУ них те же внутренние коды, что у RSR Strip и RSR Bus, поэтому Studio One может загрузить старую версию вместо новой.%n%nПеренесите их из этой папки в другое место. Программа установки их не удаляет.
+uk.OldDevFound=У папці плагінів є старі версії:%n%n%1%nВони мають ті самі внутрішні коди, що й RSR Strip та RSR Bus, тому Studio One може завантажити стару версію замість нової.%n%nПеремістіть їх із цієї папки в інше місце. Програма встановлення їх не видаляє.
 en.OldDevFound=The plug-in folder contains old versions:%n%n%1%nThey have the same internal codes as RSR Strip and RSR Bus, so Studio One may load the old version instead of the new one.%n%nPlease move them out of this folder. Setup does not delete them.
 
 [Tasks]
@@ -90,6 +103,7 @@ Type: dirifempty; Name: "{code:PrevHubDir}"; Components: hub; Check: HubMoved
 
 [Files]
 Source: "rsr.ico"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\LICENSE"; DestDir: "{app}"; DestName: "LICENSE.txt"; Flags: ignoreversion
 Source: "{#HubExe}"; DestDir: "{app}"; Components: hub; Flags: ignoreversion
 Source: "{#BuildDir}\OwnStrip_artefacts\Release\VST3\RSR Strip.vst3\*"; DestDir: "{code:VstDir}\RSR Strip.vst3"; Components: strip; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "{#BuildDir}\OwnBus_artefacts\Release\VST3\RSR Bus.vst3\*"; DestDir: "{code:VstDir}\RSR Bus.vst3"; Components: bus; Flags: ignoreversion recursesubdirs createallsubdirs

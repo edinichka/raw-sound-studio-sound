@@ -6,7 +6,7 @@ if(NOT CMAKE_BUILD_TYPE AND NOT CMAKE_CONFIGURATION_TYPES)
 endif()
 
 # The version of all three products; the installer reads it from RSR Hub.exe.
-project(RawSoundStudioSound VERSION 0.1.1 LANGUAGES C CXX)
+project(RawSoundStudioSound VERSION 0.1.2 LANGUAGES C CXX)
 
 # Static MSVC runtime: the installer needs no VC++ redistributable.
 set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")

@@ -4,7 +4,7 @@ Console-style mixing for Studio One.
 
 ![RSR Hub: six channel strips and two bus compressors in one console window](docs/images/rsr-hub.png)
 
-**Install:** download `RSR-Setup-0.1.1.exe` from the [Releases](../../releases) page and run it (Windows 10/11 x64).
+**Install:** download `RSR-Setup-0.1.2.exe` from the [Releases](../../releases) page and run it (Windows 10/11 x64).
 The setup is not signed, so Windows SmartScreen may show a warning.
 
 ## Components
@@ -75,3 +75,7 @@ Setup asks for two folders: the hub (default `C:\Program Files\RSR`) and the plu
 
 ## Credits
 Vibe-coded ("навайбкожено") by [edinichka](https://github.com/edinichka) together with Claude (Anthropic), the co-author of the code.
+
+## License
+[AGPL-3.0](LICENSE). Copyright (C) 2026 edinichka.
+RSR uses the [JUCE](https://juce.com) framework under the AGPLv3.
