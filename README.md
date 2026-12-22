@@ -1,3 +1,5 @@
+**English** | [Українська](README.uk.md)
+
 # RSR
 
 Console-style mixing for Studio One.
@@ -74,7 +76,7 @@ Setup asks for two folders: the hub (default `C:\Program Files\RSR`) and the plu
 `C:\Program Files\Common Files\VST3\RSR`). Silent install: `/SILENT /DIR="..." /VSTDIR="..."`.
 
 ## Credits
-Vibe-coded ("навайбкожено") by [edinichka](https://github.com/edinichka) together with Claude (Anthropic), the co-author of the code.
+Vibe-coded by [edinichka](https://github.com/edinichka) together with Claude (Anthropic), the co-author of the code.
 
 ## License
 [AGPL-3.0](LICENSE). Copyright (C) 2026 edinichka.
