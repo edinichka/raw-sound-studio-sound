@@ -1,0 +1,50 @@
+#include <JuceHeader.h>
+#include "MainComponent.h"
+
+// RSR Hub: standalone app. Channel Link / Bus Link plug-ins connect to it.
+class Our360Application : public juce::JUCEApplication
+{
+public:
+    const juce::String getApplicationName() override    { return "RSR Hub"; }
+    const juce::String getApplicationVersion() override { return "0.1.0"; }
+    bool moreThanOneInstanceAllowed() override          { return false; }
+
+    void initialise(const juce::String&) override
+    {
+        mainWindow = std::make_unique<MainWindow>(getApplicationName());
+    }
+
+    void shutdown() override
+    {
+        mainWindow = nullptr;
+    }
+
+    void systemRequestedQuit() override
+    {
+        quit();
+    }
+
+private:
+    class MainWindow : public juce::DocumentWindow
+    {
+    public:
+        explicit MainWindow(const juce::String& name)
+            : DocumentWindow(name, juce::Colours::black, DocumentWindow::allButtons)
+        {
+            setUsingNativeTitleBar(true);
+            setContentOwned(new MainComponent(), true);
+            setResizable(true, true);
+            centreWithSize(getWidth(), getHeight());
+            setVisible(true);
+        }
+
+        void closeButtonPressed() override
+        {
+            juce::JUCEApplication::getInstance()->systemRequestedQuit();
+        }
+    };
+
+    std::unique_ptr<MainWindow> mainWindow;
+};
+
+START_JUCE_APPLICATION(Our360Application)

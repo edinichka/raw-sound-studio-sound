@@ -1,0 +1,9 @@
+build/
+cmake-build-*/
+*.log
+installer/Output/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
