@@ -6,7 +6,7 @@ class Our360Application : public juce::JUCEApplication
 {
 public:
     const juce::String getApplicationName() override    { return "RSR Hub"; }
-    const juce::String getApplicationVersion() override { return "0.1.0"; }
+    const juce::String getApplicationVersion() override { return JUCE_APPLICATION_VERSION_STRING; }   // project(... VERSION) in CMakeLists.txt
     bool moreThanOneInstanceAllowed() override          { return false; }
 
     void initialise(const juce::String&) override

@@ -37,3 +37,6 @@ build_installer.bat
 ```
 
 Result: `installer\Output\RSR-Setup-<version>.exe`. The version is set in `CMakeLists.txt` (`project(... VERSION ...)`).
+
+Setup asks for two folders: the hub (default `C:\Program Files\RSR`) and the plug-ins (default
+`C:\Program Files\Common Files\VST3\RSR`). Silent install: `/SILENT /DIR="..." /VSTDIR="..."`.
